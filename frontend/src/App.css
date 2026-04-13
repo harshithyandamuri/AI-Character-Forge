@@ -1,0 +1,95 @@
+:root {
+  background-color: #050505;
+  color: #00ff41; /* Classic Terminal Green or change to #ff4d4d for Red */
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 10px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding: 10px;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+  padding-top: 20px;
+  flex-grow: 1;
+}
+
+.input-panel {
+  background: #111;
+  padding: 20px;
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 5px;
+}
+
+label { font-size: 0.7rem; color: #888; letter-spacing: 2px; }
+
+input, textarea {
+  background: #000;
+  border: 1px solid #444;
+  padding: 12px;
+  color: #ff4d4d;
+  font-family: inherit;
+}
+
+button {
+  background: #ff4d4d;
+  color: black;
+  border: none;
+  padding: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.terminal-screen {
+  background: #0a0a0a;
+  border: 1px solid #333;
+  padding: 30px;
+  text-align: left;
+  height: 80vh;
+  overflow-y: auto;
+  color: #e0e0e0;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-icon {
+  background: transparent;
+  color: #888;
+  border: 1px solid #333;
+  padding: 5px 10px;
+  font-size: 0.7rem;
+}
+
+.scanning {
+  animation: blink 1s infinite;
+  color: #ff4d4d;
+}
+
+@keyframes blink { 50% { opacity: 0; } }

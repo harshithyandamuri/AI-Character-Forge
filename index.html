@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Government Scheme Assistance Portal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Government Scheme Eligibility Portal</h1>
+
+<h2>Aadhaar Update Check</h2>
+<p>Is your Aadhaar updated?</p>
+
+<button onclick="aadhaarStatus('yes')">Yes</button>
+<button onclick="aadhaarStatus('no')">No</button>
+
+<div id="guidanceSection">
+    <p id="message" class="warning"></p>
+
+    <p>
+        👉 Official Aadhaar Update Website:
+        <a href="https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html" target="_blank">
+            Click here to update Aadhaar
+        </a>
+    </p>
+
+    <label><strong>Select Language:</strong></label><br>
+    <select id="languageSelect" onchange="changeLanguage()">
+        <option value="english">English</option>
+        <option value="telugu">Telugu</option>
+        <option value="hindi">Hindi</option>
+        <option value="tamil">Tamil</option>
+    </select>
+
+    <iframe id="youtubeVideo"
+        src="https://www.youtube.com/embed/Kxe2U63TQ50"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<h2>Find Nearby Government Offices</h2>
+
+<div class="controls">
+    <input type="text" id="manualLocation" placeholder="Enter city or area name">
+    <button id="searchManualBtn">Search This Location</button>
+    <button id="findBtn">Use My Live Location</button>
+</div>
+
+<div class="main-container">
+
+    <div class="left-section">
+        <div id="map"></div>
+        <div id="office-list"></div>
+    </div>
+
+    <div class="right-section">
+        <div id="chatbot">
+            <div id="chat-header">AI Scheme Assistant</div>
+            <div id="chat-body"></div>
+            <input type="text" id="chat-input" placeholder="Example: Farmer income 400000">
+        </div>
+    </div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
